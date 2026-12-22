@@ -1,65 +1,61 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "laohu8_news": [
     {
-      "title": "民主党未掌权先发力！舒默、沃伦联名致信司法部：严审英伟达收购Hugging Face",
-      "url": "https://www.laohu8.com/news/2693709579"
+      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+      "url": "https://www.laohu8.com/news/2693155844"
     },
     {
-      "title": "封堵第三方AI购物助手数月后，亚马逊终于松口：向Instinct开放，ChatGPT仍被拒",
-      "url": "https://www.laohu8.com/news/2693970828"
+      "title": "ChatGPT新功能Skydive有多烧钱？月费500美元，每周却只能用25小时！",
+      "url": "https://www.laohu8.com/news/2693170130"
     },
     {
-      "title": "Anthropic发布Claude 5.6系列模型：编程能力超越GPT-6.3，价格不变，曾因安全顾虑推迟发布",
-      "url": "https://www.laohu8.com/news/2693708239"
+      "title": "美国最大电网拍卖在即：价格几乎注定触顶，真正的悬念是美国到底有多缺电？",
+      "url": "https://www.laohu8.com/news/2693130177"
     },
     {
-      "title": "黄仁勋发表年终信，试图提振英伟达员工士气，称自己将“全力以赴”",
-      "url": "https://www.laohu8.com/news/2693320977"
+      "title": "OpenAI出手，英伟达的护城河还稳吗？",
+      "url": "https://www.laohu8.com/news/1198515696"
     },
     {
-      "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
-      "url": "https://www.laohu8.com/news/2693117972"
+      "title": "Claude Code创始人：Anthropic新合入的代码近100%由AI编写",
+      "url": "https://www.laohu8.com/news/2693137776"
     },
     {
-      "title": "美国战略石油储备跌破2.6亿桶，再创历史新低，明年将迎回补潮",
-      "url": "https://www.laohu8.com/news/2693721149"
+      "title": "美股稀土概念股逆势上涨，Critical Metals、MP Materials涨超15%",
+      "url": "https://www.laohu8.com/news/1127540423"
     },
     {
-      "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
-      "url": "https://www.laohu8.com/news/2693979270"
+      "title": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率",
+      "url": "https://www.laohu8.com/news/2693035132"
     },
     {
-      "title": "华尔街知名多头：“圣诞老人行情”已经启动，标普500指数有望于2029年突破万点大关",
-      "url": "https://www.laohu8.com/news/2693979303"
+      "title": "美股AI云计算服务商集体走低，IREN跌超7%，NEBIUS、CleanSpark跌超5%",
+      "url": "https://www.laohu8.com/news/1143116977"
     },
     {
-      "title": "美光AI内存需求能持续多久？HBM、客户长约与美国扩产",
-      "url": "https://www.laohu8.com/news/1135198836"
+      "title": "华尔街严阵以待！近13万亿美元融资市场迎年末流动性考验，三大指标值得关注",
+      "url": "https://www.laohu8.com/news/2693132302"
     },
     {
-      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-      "url": "https://www.laohu8.com/news/2693897962"
+      "title": "大摩《2027机器人年鉴》：25万亿美元市场，谁将成为最大赢家？",
+      "url": "https://www.laohu8.com/news/1190186866"
     },
     {
-      "title": "Anthropic跌幅扩大至11%，恐将创美国IPO以来最大单日跌幅",
-      "url": "https://www.laohu8.com/news/1117361794"
+      "title": "异动解读｜Anthropic盘中跌超5%，入指行情退潮叠加模型开放与安全争议升温",
+      "url": "https://www.laohu8.com/news/1101297385"
     },
     {
-      "title": "英伟达探索GPU租赁：回报为何可能翻倍？",
-      "url": "https://www.laohu8.com/news/1118356468"
+      "title": "美股存储、光通信概念股集体重挫，Coherent跌超12%，Lumentum、闪迪跌超8%",
+      "url": "https://www.laohu8.com/news/1105423332"
     },
     {
-      "title": "AI扩张的钱从哪里来？科技巨头的借债账单",
-      "url": "https://www.laohu8.com/news/1126912346"
+      "title": "美股开盘 | 三大指数涨跌不一，芯片股集体下挫，英伟达跌超5%",
+      "url": "https://www.laohu8.com/news/1194915467"
     },
     {
-      "title": "美股核电股集体走强，X-Energy涨超16%、Energy Fuels涨超7%",
-      "url": "https://www.laohu8.com/news/1149506271"
-    },
-    {
-      "title": "美股太空概念股盘初多数走高，AST SpaceMobile涨超22%",
-      "url": "https://www.laohu8.com/news/1136619601"
+      "title": "Nebius获以色列政府7.78亿美元AI算力大单：6年租用英伟达GPU，拓宽主权AI市场",
+      "url": "https://www.laohu8.com/news/2693416131"
     }
   ],
   "premarket_movers": []
